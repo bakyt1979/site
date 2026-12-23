@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Админ-панель</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+<header><strong>Админ-панель</strong><span><a href="index.html">Открыть сайт</a> <button id="logout" class="link">Выйти</button></span></header>
+<main>
+  <h1 id="formTitle">Новая запись</h1>
+  <form id="postForm">
+    <label>Заголовок <input id="title" required></label>
+    <label>Текст <textarea id="text" rows="5" required></textarea></label>
+    <div class="row">
+      <button id="save">Опубликовать</button>
+      <button type="button" id="cancel" class="link" hidden>Отменить</button>
+    </div>
+  </form>
+  <h2>Все записи</h2>
+  <div id="list"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
